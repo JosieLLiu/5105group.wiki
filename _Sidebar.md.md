@@ -17,12 +17,12 @@
 - [User Feedback System and Iterative Improvement](./Evaluation-and-Validation#User-Feedback-System-and-Iterative-Improvement)
 
 ## Model Extensions -- Transportation Data
-- Employee and Business Travel Emissions
- - [Basic Transportation Emissions Calculator](./Basic-Transportation-Emissions-Calculator)
- - [Real-Time Data-Based Transportation Emissions](./Real-Time-Data-Based-Transportation-Emissions)
- - [Business Travel Emissions](./Business-Travel-Emissions)
-- Shared Building Emissions and Resource Management
- - [Carbon Emission Allocation and Tracking](./Carbon-Emission-Allocation-and-Tracking)
- - [Procurement Emissions](./Procurement-Emissions)
- - [Waste Emissions](./Waste-Emissions)
+- [Employee and Business Travel Emissions]
+  - [Basic Transportation Emissions Calculator](./Basic-Transportation-Emissions-Calculator)
+  - [Real-Time Data-Based Transportation Emissions](./Real-Time-Data-Based-Transportation-Emissions)
+  - [Business Travel Emissions](./Business-Travel-Emissions)
+- [Shared Building Emissions and Resource Management]
+  - [Carbon Emission Allocation and Tracking](./Carbon-Emission-Allocation-and-Tracking)
+  - [Procurement Emissions](./Procurement-Emissions)
+  - [Waste Emissions](./Waste-Emissions)
 
