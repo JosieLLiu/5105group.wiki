@@ -89,3 +89,17 @@ uncertainty_estimation = pd.DataFrame({
 ### Summary
 
 This Monte Carlo simulation-based uncertainty estimation provides insights into the variability of GHG emissions due to the stochastic nature of emission factors. The results include the mean emissions, standard deviation, and confidence intervals, allowing stakeholders to understand the potential range of emissions and make informed decisions.
+
+![](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Visualization/99.png?raw=true)
+*·The boxplot for electricity usage shows that most buildings consume between 0.5M and 1.0M kWh of electricity.*  
+*·The natural gas usage box has a wide range, from approximately 0.5M to 2.5M kWh, indicating significant differences in usage across buildings.*  
+*·The water usage data shows considerable dispersion, with some buildings consuming very high amounts of water, reaching up to 60,000 m³.*  
+
+**Identify High Energy-Consuming Buildings and Optimize Management:**  
+*The outliers (whether electricity, natural gas, or water) represent buildings with high energy consumption, which may have energy management issues or inefficient equipment.Customers can conduct in-depth investigations of these buildings, analyze their specific use and energy consumption patterns, and develop energy-saving plans or upgrade equipment to reduce energy consumption.*  
+
+![](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Visualization/Distribution%20of%20Mean%20GHG%20Emissions%20(Monte%20Carlo%20Simulations).png?raw=true)
+*1. Histogram of Average GHG Emissions per Building: The distribution of emissions shows a certain skewness, with a peak concentrated in the lower emission range, meaning that the average emissions for most buildings are relatively low. On the right side, we see some higher emission values, indicating that a few buildings have significantly higher emissions, which may be related to their size, usage intensity, or other factors. If a building's GHG emissions exceed the average, it may require targeted optimization, such as improving energy efficiency to reduce the overall carbon footprint.*  
+
+![](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Visualization/GHG%20Emissions%20with%2095%25%20Confidence%20Interval%20for%20Each%20Building.png?raw=true)
+*2. GHG Emissions per Building with 95% Confidence Interval: This chart shows the greenhouse gas emissions (GHG) for each building along with their 95% confidence intervals. Each blue dot represents the average emissions of a building, while the red error bars indicate the estimated confidence intervals. Most buildings' emissions are concentrated within a certain range, but some have longer error bars, suggesting higher uncertainty in the emission estimates, likely due to significant variations in energy usage. By identifying buildings with high uncertainty in emission estimates, customers can focus on analyzing energy management strategies for these buildings and consider more refined management approaches to reduce emission uncertainty.*  
