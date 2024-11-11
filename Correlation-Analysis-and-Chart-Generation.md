@@ -16,6 +16,7 @@ To gain a deeper understanding of the factors influencing GHG emissions, the fol
 
 - **Analysis by Building Age**: A heatmap is generated to show the relationship between building age groups and GHG emissions. This helps in identifying trends based on building vintage, providing insights into whether older or newer buildings tend to have higher emissions. These findings are particularly useful for policy recommendations, such as prioritizing retrofitting initiatives for older buildings to reduce emissions.
 ![](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Visualization/Heatmap-%20Building%20Age%20vs%20GHG%20Emissions.png?raw=true)
+
 *1. The heatmap shows the relationship between different building age groups and GHG emissions.*
 
 *2. Buildings aged **0-10 years** have relatively low emissions, while buildings aged **21-50 years** have the highest emissions, especially in the **41-50 year** group.*
@@ -27,6 +28,7 @@ To gain a deeper understanding of the factors influencing GHG emissions, the fol
 
 - **Box Plots by Building Count and Occupancy**: Box plots are used to analyze GHG emissions by the number of buildings and occupancy rates, highlighting differences in emissions based on these factors. Understanding the impact of building density and utilization on overall emissions can help in creating more efficient building management strategies. It also aids in developing targeted interventions to optimize occupancy and reduce emissions in densely populated building clusters.
 ![](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Visualization/Boxplot-%20Number%20of%20Buildings%20vs%20GHG%20Emissions.png?raw=true)
+
 *1. The box plot shows GHG emissions under different occupancy rates.*
 
 *2. GHG emissions increase with higher occupancy rates, especially for buildings with **51-75%** occupancy, which show a higher median emission level.*
@@ -37,6 +39,7 @@ To gain a deeper understanding of the factors influencing GHG emissions, the fol
 
 
 ![](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Visualization/Boxplot-%20Occupancy%20vs%20GHG%20Emissions.png?raw=true)
+
 *1. The box plot shows GHG emissions under different occupancy rates.*
 
 *2. GHG emissions increase with higher occupancy rates, especially for buildings with **51-75%** occupancy, which show a higher median emission level.*
