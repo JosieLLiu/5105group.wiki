@@ -55,7 +55,7 @@ for i in range(n_simulations):
     # Store total emissions for this simulation
     simulation_results.append(emissions)
 ```
-###3.Analyze Simulation Results
+### 3.Analyze Simulation Results
 
 Convert the simulation results into a NumPy array and calculate key statistical metrics:
 
@@ -73,10 +73,10 @@ std_emission = np.std(simulation_results, axis=0)
 percentile_95 = np.percentile(simulation_results, [2.5, 97.5], axis=0)
 ```
 
-###4.Summarize Results in a DataFrame
+### 4.Summarize Results in a DataFrame
 Create a DataFrame to display the uncertainty estimation results, including mean, standard deviation, and 95% confidence interval for GHG emissions.
 
-python```
+```python
 # Create a summary DataFrame
 uncertainty_estimation = pd.DataFrame({
     'Mean GHG Emission (kg CO2e)': mean_emission,
@@ -86,5 +86,6 @@ uncertainty_estimation = pd.DataFrame({
 })
 ```
 
-Summary
+### Summary
+
 This Monte Carlo simulation-based uncertainty estimation provides insights into the variability of GHG emissions due to the stochastic nature of emission factors. The results include the mean emissions, standard deviation, and confidence intervals, allowing stakeholders to understand the potential range of emissions and make informed decisions.
