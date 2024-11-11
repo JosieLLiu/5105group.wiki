@@ -19,7 +19,7 @@ The script conducts EDA on the processed data to uncover patterns and relationsh
   *3. In some cases, the outliers may not be errors. For example, in the energy usage data, some buildings may indeed have very high energy consumption. If these values are consistent with the actual situation, deleting them may be misleading.*  
 
 - **Correlation Analysis**: A correlation matrix and heatmap are generated to visualize relationships between numerical features. This is important for feature selection, as it helps to identify highly correlated variables, which could lead to multicollinearity issues in modeling.
-  
+  ![](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Visualization/Pairplot%20of%20Key%20Variables%20and%20log%20GHG%20Emissions.png?raw=true)
   - The heatmap shows significant positive correlations between energy consumption metrics (e.g., electricity, natural gas) and GHG emissions. These findings provide a basis for subsequent feature selection, suggesting that energy consumption metrics directly related to emissions should be used for modeling. Additionally, some features, such as building area and energy consumption, also exhibit high correlations, which could lead to multicollinearity issues that need to be addressed during feature selection.
 
 - **Pair Plot Analysis**: Pair plots allow for preliminary observations of key variable relationships, focusing on energy consumption metrics and GHG emissions. This helps in visually detecting patterns and potential interactions between features, which can guide feature engineering.
