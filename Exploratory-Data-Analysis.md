@@ -1,4 +1,3 @@
-```markdown
 # Exploratory Data Analysis (EDA)
 
 The script conducts EDA on the processed data to uncover patterns and relationships. Key steps include:
@@ -23,5 +22,4 @@ The script conducts EDA on the processed data to uncover patterns and relationsh
   - The heatmap shows significant positive correlations between energy consumption metrics (e.g., electricity, natural gas) and GHG emissions. These findings provide a basis for subsequent feature selection, suggesting that energy consumption metrics directly related to emissions should be used for modeling. Additionally, some features, such as building area and energy consumption, also exhibit high correlations, which could lead to multicollinearity issues that need to be addressed during feature selection.
 
 - **Pair Plot Analysis**: Pair plots allow for preliminary observations of key variable relationships, focusing on energy consumption metrics and GHG emissions. This helps in visually detecting patterns and potential interactions between features, which can guide feature engineering.
-```
 
