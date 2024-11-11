@@ -1,7 +1,7 @@
 # **Navigation**
 
 ## Data Processing and Exploration
-- [Data Sources and Indicator Rationale](./Data-Sources-and-Indicator-Rationale)
+- [Data Sources Collection](./Data-Sources-Collection)
 - [Data Preprocessing Steps](./Data-Preprocessing-Steps)
 - [Exploratory Data Analysis (EDA)](./Exploratory-Data-Analysis)
   - [Preliminary Data Exploration](./Preliminary-Data-Exploration)
