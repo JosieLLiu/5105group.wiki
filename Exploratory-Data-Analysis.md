@@ -24,3 +24,11 @@ The script conducts EDA on the processed data to uncover patterns and relationsh
 
 - **Pair Plot Analysis**: Pair plots allow for preliminary observations of key variable relationships, focusing on energy consumption metrics and GHG emissions. This helps in visually detecting patterns and potential interactions between features, which can guide feature engineering.
  ![](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Visualization/Pairplot%20of%20Key%20Variables%20and%20log%20GHG%20Emissions.png?raw=true)
+# Code Overview
+
+Brief description of key functions in `data_processing.py`:
+
+- `plot_log_ghg_distribution(df)`: Plots a histogram of log-transformed GHG emissions.
+- `outliers_processing(df, columns)`: Identifies and removes outliers based on the IQR method.
+- `plot_correlation_matrix(df)`: Displays a correlation matrix for numerical features.
+- `plot_pairplot(df)`: Generates a pair plot for key variables and GHG emissions.
