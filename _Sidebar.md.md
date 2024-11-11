@@ -17,12 +17,12 @@
 - [User Feedback System and Iterative Improvement](./Evaluation-and-Validation#User-Feedback-System-and-Iterative-Improvement)
 
 ## Model Extensions -- Transportation Data
-- [Commuting Emission Estimation](./Commuting-Emission-Estimation)
-  - [Data Integration and Methodology](./Commuting-Emission-Estimation#Data-Integration-and-Methodology)
-  - [Geospatial Analysis for Commuting Patterns](./Commuting-Emission-Estimation#Geospatial-Analysis-for-Commuting-Patterns)
-  - [Dynamic Updates Based on Infrastructure Changes](./Commuting-Emission-Estimation#Dynamic-Updates-Based-on-Infrastructure-Changes)
-- [Scope 3 Emission Estimation for Office Buildings](./Scope-3-Emission-Estimation-for-Office-Buildings)
-  - [Employee Business Travel Emissions](./Scope-3-Emission-Estimation-for-Office-Buildings#Employee-Business-Travel-Emissions)
-  - [Procurement and Waste Disposal Emissions](./Scope-3-Emission-Estimation-for-Office-Buildings#Procurement-and-Waste-Disposal-Emissions)
-  - [Emission Allocation in Multi-Tenant Buildings](./Scope-3-Emission-Estimation-for-Office-Buildings#Emission-Allocation-in-Multi-Tenant-Buildings)
+- Employee and Business Travel Emissions
+ - [Basic Transportation Emissions Calculator](./Basic-Transportation-Emissions-Calculator)
+ - [Real-Time Data-Based Transportation Emissions](./Real-Time-Data-Based-Transportation-Emissions)
+ - [Business Travel Emissions](./Business-Travel-Emissions)
+- Shared Building Emissions and Resource Management
+ - [Carbon Emission Allocation and Tracking](./Carbon-Emission-Allocation-and-Tracking)
+ - [Procurement Emissions](./Procurement-Emissions)
+ - [Waste Emissions](./Waste-Emissions)
 
