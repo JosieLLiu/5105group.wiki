@@ -4,10 +4,10 @@ To gain a deeper understanding of the factors influencing GHG emissions, the fol
 
 - **Density Plots by Building Type**: The distribution of log-transformed GHG emissions across different building types is visualized using density plots, revealing variations among different categories. This analysis helps us understand how building types influence emissions, highlighting specific building categories that might contribute more significantly to emissions. Such insights are crucial for targeting emission reduction strategies.
 ![](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Visualization/Density%20Plot%20of%20Log-Transformed%20GHG%20Emissions%20by%20Building%20Type.png?raw=true)
-*1. This chart shows the density distribution of log-transformed GHG emissions for different building types.*
-*2. **Multifamily Housing** has the narrowest distribution with the highest peak, indicating that most multifamily housing buildings have relatively low and concentrated emissions.*
-*3. **Office** and **Non-Refrigerated Warehouse** have a wider distribution, suggesting higher variability in emissions. Office buildings generally have higher emissions compared to multifamily housing.*
-*4. **Other** building types have a more even and broader distribution, likely due to the diverse purposes and scales of these buildings.*
+*1. This chart shows the density distribution of log-transformed GHG emissions for different building types.*. 
+*2. **Multifamily Housing** has the narrowest distribution with the highest peak, indicating that most multifamily housing buildings have relatively low and concentrated emissions.*. 
+*3. **Office** and **Non-Refrigerated Warehouse** have a wider distribution, suggesting higher variability in emissions. Office buildings generally have higher emissions compared to multifamily housing.*. 
+*4. **Other** building types have a more even and broader distribution, likely due to the diverse purposes and scales of these buildings.*. 
 
 - **Analysis by Building Age**: A heatmap is generated to show the relationship between building age groups and GHG emissions. This helps in identifying trends based on building vintage, providing insights into whether older or newer buildings tend to have higher emissions. These findings are particularly useful for policy recommendations, such as prioritizing retrofitting initiatives for older buildings to reduce emissions.
 ![](https://github.com/zouchengyang/5105group/blob/main/SubgroupA/Visualization/Heatmap-%20Building%20Age%20vs%20GHG%20Emissions.png?raw=true)
