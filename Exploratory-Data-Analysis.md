@@ -3,6 +3,7 @@
 The script conducts EDA on the processed data to uncover patterns and relationships. Key steps include:
 
 - **Distribution Analysis**: Histograms are plotted to visualize the distribution of GHG emissions, both in raw and log-transformed form. This helps in understanding the spread and skewness of the data, identifying any asymmetries or heavy tails that may require special treatment.
+
   
   1. The original GHG emissions data has significant skewness, and applying a logarithmic transformation helps reduce this skewness, resulting in a more uniform distribution. This approach helps minimize the bias caused by extreme values (e.g., buildings with very high emissions), making the data more suitable for modeling and predictive analysis.
   2. **Data Aggregation**: The highest bar in the histogram represents approximately 3500 data points concentrated within a specific range, indicating that most buildings have emissions within a relatively narrow range. This type of distribution helps identify the "typical" emission levels for buildings.
