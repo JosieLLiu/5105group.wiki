@@ -35,6 +35,7 @@ def __init__(self):
         'gas': 0.244,  # kg CO2e/kWh
         'waste': (0.2, 0.4)  # kg CO2e/m³
     }
+```
 
 #### 2. Single Resource Emission Calculation
 
@@ -54,6 +55,7 @@ def calculate_emission(self, resource, usage):
     
     emission = usage * factor
     return emission
+```
 
 #### 3. Total Emissions Calculation
 
@@ -73,6 +75,7 @@ def calculate_all_emissions(self, usage_data):
         total_emission += emission
     emissions['total'] = total_emission
     return emissions
+```
 
 ## Advantages of the Direct Emission Factor Method
 
